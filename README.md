@@ -1,8 +1,5 @@
-> **Backup/clone of [MarshMeadow/Dartotsu](https://github.com/MarshMeadow/Dartotsu) — fork of [aayush2622/Dartotsu](https://github.com/aayush2622/Dartotsu)** — mirrored copy for archival; development happens on the upstream repo.
-
----
-
 > **Backup/clone of [MarshMeadow/Dartotsu](https://github.com/MarshMeadow/Dartotsu)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [aayush2622/Dartotsu](https://github.com/aayush2622/Dartotsu)** — this backup mirrors a fork; development happens on the upstream repo.
 
 ---
 
